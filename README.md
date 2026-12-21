@@ -4,7 +4,7 @@ Test whether a downloader safely resumes interrupted transfers and restarts when
 remote representation changes. Four deterministic HTTP endpoints run on `127.0.0.1`.
 No input files, upstream network calls, API keys, or runtime dependencies are needed.
 
-[中文说明](README.zh-CN.md) · [Design and limits](docs/design.md) · [MIT](LICENSE)
+[中文说明](README.zh-CN.md) · [Design and limits](docs/design.md) · [MITNC-1.0](LICENSE)
 
 ## Install and prove the core flow
 
